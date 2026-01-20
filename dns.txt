@@ -1,0 +1,5 @@
+google.com      142.250.78.142
+teste.com       1.2.3.4
+meupc.local     127.0.0.1
+pudim.com.br    54.233.169.19
+facebook.com    157.240.22.35
